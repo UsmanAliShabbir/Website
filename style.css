@@ -1,0 +1,39 @@
+.nav{
+    margin-top: 0%;
+    background-color: rgb(1, 1, 82);
+}
+a {
+    color: white;
+    text-decoration-line: none;
+}
+.mainbanner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pics{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px;
+}
+.mainpic {
+    width: 100%;
+}
+h1{
+    font-size: 50px;
+    margin-bottom: 7px;
+}
+h1 {
+    font-size: 50px;
+    margin-bottom: 7px;
+}
+p {
+    font-size: 25px;
+
+}
